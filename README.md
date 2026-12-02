@@ -1,4 +1,4 @@
-# AUREA — Glassmorphism Clothing Store (React + JavaScript)
+ Glassmorphism Clothing Store (React + JavaScript)
 
 ## Structure
 - `src/pages/HomePage.jsx` — Smooth parallax hero, trending 4-column grid, lookbook parallax band, palette story, VIP newsletter
